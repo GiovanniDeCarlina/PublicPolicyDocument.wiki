@@ -37,6 +37,7 @@ Each argument will be of one of the Sound Argument Interlocks:
 ## Abduction:
 > > _ "When you have eliminated the impossible, whatever remains, however improbable, must be the truth." _
 > > _ -- Sherlock Holmes _
+
 Whatever remains must be flawless and true, using only information we can prove beyond any doubt. At the end of this exercise, society will have a document which can govern every aspect of ones experience in a as-perfect-as-possible reality. 
 
 # First Question: Is there more?
