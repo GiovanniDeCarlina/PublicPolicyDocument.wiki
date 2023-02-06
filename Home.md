@@ -26,6 +26,8 @@ In this example, both would be true if y=0, but y does not always = 0, so this I
 Untrue Premise
 Not deductively sound - Needs deductive reasoning.
 Fiat - Needs counterargument or it is a Sound Argument.
+Argument includes 'nothingness' - The absence of particle-X in Set A does not conclude that Set B has all the particle-X's.
+Language wrong - Occasionally, language interferes with 
 
 # Critical Evaluation: Arguments
 The top of this chart is a "Sound Argument". 
@@ -34,4 +36,7 @@ The top of this chart is a "Sound Argument".
 ## Abduction:
 > > _**"When you have eliminated the impossible, whatever remains, however improbable, must be the truth." **_
 > > _**-- Sherlock Holmes**_
-Whatever remains must not be flawed or untrue. Using only information we can prove. There will be two 
+Whatever remains must be flawless and true, using only information we can prove beyond any doubt. At the end of this exercise, society will have a document which can govern every aspect of ones experience in a as-perfect-as-possible reality. 
+
+#First Question: Is there more than what we see? 
+
