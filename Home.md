@@ -40,7 +40,7 @@ Each argument will be of one of the Sound Argument Interlocks:
 
 Whatever remains must be flawless and true, using only information we can prove beyond any doubt. At the end of this exercise, society will have a document which can govern every aspect of ones experience in a as-perfect-as-possible reality. 
 
-# First Question: Is there more?
+# First, A Test Question: Is there more?
 
 [0 = No.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Sample0) There is nothing more than what we can or would be able to observe or prove if all requirements were met. All of reality is restricted only what can be proved or would be able to prove. 
 
@@ -48,10 +48,17 @@ Whatever remains must be flawless and true, using only information we can prove 
 
 Having gone through this exercise and exploring a bit, we divert back to the subject at hand, namely the just rule of people and things. 
 
-# Second Question: 
+# First Real Question: 
 
-[0 = Option 0](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/0)
-This is option 0
+The top of our governing document, the pinnacle and crest of our singular core belief must be Question number 1. As such, it is extremely difficult to know what that question would be. To establish a kernel around which a framework of government will be drawn, I submit the following question, which is almost certainly NOT our core belief, but it will create the framework we seek. 
 
-[1 = Option 1](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/1)
-This is option 1
+Scenario: My home is situated in a suburb of the United States. There is a stop sign on each of the corners of the intersection near my home. Some cars come to a complete stop when they pass through the intersection, and some cars travel in excess of 50 miles per hour through the intersection. From this one observation, I could create a plethora of first questions. 
+* There should be stop signs - There should not be stop signs.
+* Residential traffic must be regulated - Residential traffic must not be regulated.
+* Traffic laws for suburbs must be the same for all suburbs - Traffic laws for suburbs cannot be the same for all suburbs.
+
+So, let's start with the first one. Should traffic of any sort be controlled. 
+
+[0 = No. ](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/0) Traffic must not be controlled in any way. 
+
+[1 = Yes. ](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/1) Traffic must be controlled. 
