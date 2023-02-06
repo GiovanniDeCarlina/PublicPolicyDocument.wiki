@@ -1,7 +1,10 @@
-Welcome to the PolicyDocument. The purpose of this document is to outline the meta-code of a system which contains the logic required to accurately document, route, flag, process, and represent a form of government which provides the highest benefits for all in the most fair way. Essentially, a form of government which would provide the highest probability of benefiting the most number of people under it which also addressing several significant factors. First, this form of government has two shared top priorities of the same weight and eminence. They are: 
+Welcome to the PolicyDocument. The purpose of this document is to outline the meta-code of a system which contains the logic required to accurately document, route, flag, process, and represent a form of government which provides the highest benefits for all in the most fair way using the methods of the Socratic Method to do so. The practice of this process will also address several significant factors to accomplish the end of its effort. First, this form of government has two shared top priorities of the same weight and eminence. They are: 
 
 1. For the benefit the largest number of its citizens
 2. Without undo burden to anyone
+
+Beyond these twin priorities, there will be place for discussion, proving, arguing (not Internet arguing, but more like 'presenting an argument' which would include things like 'proof' and 'truth' (See: Truth-Social for evidences against both terms). 
+
 
 # The Logic of Philosophy: The Value Theory of Ethics and Esthetics
 ## Interlocks: 
@@ -12,10 +15,12 @@ Option 1: x <= y
 Option 2: > y
 
 The following is an example of incorrectly stated options: 
+
 Statement: x = |y^2|
 Option 1: x <= y
 Option 2: x = 0
-In this example, both would be true if y=0, but y does not always = 0, so this Interlock is invalid
+
+In this example, both would be true if y=0, but y does not always = 0, so this Interlock is invalid even though both items in the Interlock could be true. 
 
 # Flags: 
 Untrue Premise
