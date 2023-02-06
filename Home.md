@@ -39,6 +39,8 @@ The top of this chart is a "Sound Argument".
 Whatever remains must be flawless and true, using only information we can prove beyond any doubt. At the end of this exercise, society will have a document which can govern every aspect of ones experience in a as-perfect-as-possible reality. 
 
 #First Question: Is there more than what we see? 
+
 0 = No. There is nothing more to reality than what we can currently see, observe, measure, etc.
+
 1 = Yes. There is something more to reality than what we can currently see, observe, measure, etc.
 
