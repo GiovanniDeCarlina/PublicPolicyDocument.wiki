@@ -41,9 +41,9 @@ Whatever remains must be flawless and true, using only information we can prove 
 
 # First Question: Is there more?
 
-[0 = No.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/0sample) There is nothing more than what we can or would be able to observe or prove if all requirements were met. All of reality is restricted only what can be proved or would be able to prove. 
+[0 = No.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Sample0) There is nothing more than what we can or would be able to observe or prove if all requirements were met. All of reality is restricted only what can be proved or would be able to prove. 
 
-[1 = Yes.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/1sample) There is something more to reality than what we can or would be able to observe or prove. Argument is submitted without further restriction.
+[1 = Yes.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Sample1) There is something more to reality than what we can or would be able to observe or prove. Argument is submitted without further restriction.
 
 Having gone through this exercise and exploring a bit, we divert back to the subject at hand, namely the just rule of people and things. 
 
