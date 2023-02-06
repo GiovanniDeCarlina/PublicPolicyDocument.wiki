@@ -27,10 +27,11 @@ Untrue Premise
 Not deductively sound - Needs deductive reasoning.
 Fiat - Needs counterargument or it is a Sound Argument.
 Argument includes 'nothingness' - The absence of particle-X in Set A does not conclude that Set B has all the particle-X's.
-Language wrong - Occasionally, language interferes with 
+Language is flawed- Occasionally, language interferes with 
 
 # Critical Evaluation: Arguments
 The top of this chart is a "Sound Argument". 
+Each argument will be of one of the Sound Argument Interlocks: 
 ## Inductive Arguments: Conclusion is only 'likely' to be true. Probabilities. Theories. Educated guesses. 
 ## Deductive Argument: True premises lead to true conclusions. 
 ## Abduction:
@@ -40,7 +41,7 @@ Whatever remains must be flawless and true, using only information we can prove 
 
 #First Question: Is there more than what we see? 
 
-0 = No. There is nothing more to reality than what we can currently see, observe, measure, etc.
+[0 = No.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/0) There is nothing more to reality than what we can or would be able to observe or prove. All of reality is restricted to the physical or measurable and there is no actual plane or reality other than the one we are experiencing at this moment. 
 
-1 = Yes. There is something more to reality than what we can currently see, observe, measure, etc.
+[1 = Yes.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/1) There is something more to reality than what we can or would be able to observe or prove. This argument 
 
