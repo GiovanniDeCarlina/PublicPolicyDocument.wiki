@@ -26,10 +26,10 @@ Fiat - Needs counterargument or it is a Sound Argument.
 # Critical Evaluation
 ## Arguments
 ### Inductive Arguments: Conclusion is only 'likely' to be true. Probabilities. Theories. Educated guesses. 
+### Deductive Argument: True premises lead to true conclusions. 
+### Abduction:
 > > _**"When you have eliminated the impossible, whatever remains, however improbable, must be the truth." **_
 > > _**-- Sherlock Holmes**_
-
 Whatever remains must not be flawed or untrue. 
-### Deductive Argument: True premises lead to true conclusions. 
 
 
