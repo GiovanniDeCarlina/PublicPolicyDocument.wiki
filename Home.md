@@ -3,6 +3,13 @@ Welcome to the PolicyDocument. The purpose of this document is to outline the me
 1. For the benefit the largest number of its citizens
 2. Without undo burden to anyone
 
+# Header1
+This is under Header 1
+## Header2
+This is under Header 2
+### Header3
+This is under Header 3
+
 # The Logic of Philosophy:
 
 Value Theory: Ethics vs Esthetics
