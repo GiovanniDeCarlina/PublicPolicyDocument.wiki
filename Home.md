@@ -49,4 +49,8 @@ Having gone through this exercise and exploring a bit, we divert back to the sub
 
 # Second Question: 
 
-What should
+[0 = Option 0](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/0)
+This is option 0
+
+[1 = Option 1](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/1)
+This is option 1
