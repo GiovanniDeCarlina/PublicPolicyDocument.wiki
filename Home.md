@@ -20,11 +20,12 @@ Top of the Chart: Sound Argument.
 
 # Flags: 
 Untrue Premise
-Not deductively sound - needs deductive reasoning. 
+Not deductively sound - Needs deductive reasoning.
+Fiat - Needs counterargument or it is a Sound Argument.
+
+# Critical Evaluation
+## Arguments
+### Inductive Arguments: Conclusion is only 'likely' to be true. Probabilities. Theories. Educated guesses. 
+### Deductive Argument: True premises lead to true conclusions. 
 
 
-
-Critical Evaluation
-Argument
-
- 
