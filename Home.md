@@ -42,9 +42,9 @@ Whatever remains must be flawless and true, using only information we can prove 
 
 # First, A Test Question: Is there more?
 
-[0 = No.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Sample0) There is nothing more than what we can or would be able to observe or prove if all requirements were met. All of reality is restricted only what can be proved or would be able to prove. 
+[0 = Yes.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Sample0) There is something more to reality than what we can or would be able to observe or prove. Argument is submitted without further restriction.
 
-[1 = Yes.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Sample1) There is something more to reality than what we can or would be able to observe or prove. Argument is submitted without further restriction.
+[1 = No.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Sample1) There is nothing more than what we can or would be able to observe or prove if all requirements were met. All of reality is restricted only what can be proved or would be able to prove.
 
 Having gone through this exercise and exploring a bit, we divert back to the subject at hand, namely the just rule of people and things. 
 
@@ -59,6 +59,8 @@ Scenario: My home is situated in a suburb of the United States. There is a stop 
 
 So, let's start with the first one. Should traffic of any sort be controlled. 
 
-[0 = No. ](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/0) Traffic must not be controlled in any way. 
+[0 = Yes. ](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/0) Traffic must be controlled. 
 
-[1 = Yes. ](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/1) Traffic must be controlled. 
+[1 = No. ](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/1) Traffic must not be controlled in any way. 
+
+
