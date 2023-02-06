@@ -1,15 +1,21 @@
-Welcome to the PolicyDocument. The purpose of this document is to outline the metacode of a system which contains the logic required to accurately document, route, flag, process, and represent a form of government which provides the highest benefits for all in the most fair way. Essentially, a form of government which would provide the highest probability of benefiting the most number of people under it which also addressing several significant factors. First, this form of government has two shared top priorities of the same weight and eminence. They are: 
+Welcome to the PolicyDocument. The purpose of this document is to outline the meta-code of a system which contains the logic required to accurately document, route, flag, process, and represent a form of government which provides the highest benefits for all in the most fair way. Essentially, a form of government which would provide the highest probability of benefiting the most number of people under it which also addressing several significant factors. First, this form of government has two shared top priorities of the same weight and eminence. They are: 
 
 1. For the benefit the largest number of its citizens
 2. Without undo burden to anyone
 
-# The Logic of Philosophy:
+# The Logic of Philosophy: The Value Theory of Ethics and Esthetics
+## Interlocks: 
+Each Interlock webpage on this forum will contain two and only two options for the user. These choices may be "A or B", "Toast or Jam" or any two opposing statements. For example, the following would be a good example of the two options: 
 
-Value Theory: Ethics vs Esthetics
+Statement: x = |y^2|
+Option 1: x <= y
+Option 2: > y
 
-True or False pages will contain a concisely stated proposed fact accompanied by two choices. True and False checkboxes will direct users down the thread for the answer they gave. 
-
-
+The following is an example of incorrectly stated options: 
+Statement: x = |y^2|
+Option 1: x <= y
+Option 2: x = 0
+In this example, both would be true if y=0, but y does not always = 0, so this Interlock is invalid
 
 # Flags: 
 Untrue Premise
@@ -23,6 +29,4 @@ The top of this chart is a "Sound Argument".
 ## Abduction:
 > > _**"When you have eliminated the impossible, whatever remains, however improbable, must be the truth." **_
 > > _**-- Sherlock Holmes**_
-Whatever remains must not be flawed or untrue. Using only information we can prove. 
-
-
+Whatever remains must not be flawed or untrue. Using only information we can prove. There will be two 
