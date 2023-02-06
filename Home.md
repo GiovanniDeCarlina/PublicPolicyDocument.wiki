@@ -26,6 +26,7 @@ Fiat - Needs counterargument or it is a Sound Argument.
 # Critical Evaluation
 ## Arguments
 ### Inductive Arguments: Conclusion is only 'likely' to be true. Probabilities. Theories. Educated guesses. 
+  Not flawed or untrue. 
 ### Deductive Argument: True premises lead to true conclusions. 
 
 
