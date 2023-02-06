@@ -26,7 +26,9 @@ Fiat - Needs counterargument or it is a Sound Argument.
 # Critical Evaluation
 ## Arguments
 ### Inductive Arguments: Conclusion is only 'likely' to be true. Probabilities. Theories. Educated guesses. 
-  Not flawed or untrue. 
+`"When you have eliminated the impossible, whatever remains, however improbable, must be the truth." `
+           `-- [Sherlock Holmes]([https://en.wikiquote.org/wiki/Sherlock_Holmes](https://en.wikiquote.org/wiki/Sherlock_Holmes))`
+Whatever remains must not be flawed or untrue. 
 ### Deductive Argument: True premises lead to true conclusions. 
 
 
