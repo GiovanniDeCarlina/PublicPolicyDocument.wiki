@@ -39,9 +39,8 @@ Each argument will be of one of the Sound Argument Interlocks:
 > > _**-- Sherlock Holmes**_
 Whatever remains must be flawless and true, using only information we can prove beyond any doubt. At the end of this exercise, society will have a document which can govern every aspect of ones experience in a as-perfect-as-possible reality. 
 
-# First Question: Is there more than what we see? 
+# First Question: Is there more?
 
-[0 = No.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/0) There is nothing more to reality than what we can or would be able to observe or prove. All of reality is restricted to the physical or measurable and there is no actual plane or reality other than the one we are experiencing at this moment. 
+[0 = No.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/0) There is nothing more than what we can or would be able to observe or prove if all requirements were met. All of reality is restricted only what can be proved or would be able to prove. 
 
-[1 = Yes.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/1) There is something more to reality than what we can or would be able to observe or prove. This argument 
-
+[1 = Yes.](https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/1) There is something more to reality than what we can or would be able to observe or prove. Argument is submitted without further restriction.
