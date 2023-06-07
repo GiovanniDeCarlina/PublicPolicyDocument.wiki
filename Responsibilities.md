@@ -1,17 +1,20 @@
 Regardless of who is being considered, whether the individual, a quasi-identifiable group, or the whole of society, there are basic aspects of civility that we are all responsible for both individually and as a body. These include: 
-# Respect
-# Peace
-# Wellbeing
-# Prosperity
-# Enable
+* Respect
+* Peace
+* Wellbeing
+* Prosperity
+* Enable
 
 ***
 
 # Self
 # Others
-Persons and Personhood - Gradient or Cognitive criteria here? 
-## Gradient - A 'person' with a more developed brain is declared to be 'more of a person' than a person with a less developed brain, and would therefore be favored over the other - all else being the same. This seems to give way to racism, caste systems, and all manner of historically flawed governance.
-## Cognitive - A 'person' is a 'person' when they have the capability to sense:
+
+***
+
+# Persons and Personhood - Gradient or Cognitive criteria here? 
+Gradient - A 'person' with a more developed brain is declared to be 'more of a person' than a person with a less developed brain, and would therefore be favored over the other - all else being the same. This seems to give way to racism, caste systems, and all manner of historically flawed governance.
+Cognitive - A 'person' is a 'person' when they have the capability to sense:
 - self preservation: A fully grown human being
 - self existence: A toddler at about 3-5 years
 - surroundings: An infant up to 18 months
