@@ -7,7 +7,11 @@ The First Commandment, then is, "Thou shalt not engage in bitter talk." (KJV eno
 Author's Note: If you find this initial outline to be lacking in its mutual exclusivity (meaning nothing can be in two camps at the same time and at the same level), or if it is not jointly exhaustive (meaning that there are situations not covered by a parent topic and therefore would otherwise be left out), please clone this repo, make the necessary changes (slowly and methodically), and commit them back. 
 
 The first assertion is that everything in a society can be divided into two sets of two areas; Rights & Responsibilities, and Permissible & Prohibited.
-# Rights - https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Rights
-# Responsibilities - https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Responsibilities
-# Permissible - https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Permissible
-# Prohibited - https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Prohibited
+# Rights
+* https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Rights
+# Responsibilities
+* https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Responsibilities
+# Permissible
+* https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Permissible
+# Prohibited
+* https://github.com/GiovanniDeCarlina/PolicyDocument/wiki/Prohibited
