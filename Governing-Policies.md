@@ -7,54 +7,8 @@ The First Commandment, then is, "Thou shalt not engage in bitter talk." (KJV eno
 Author's Note: If you find this initial outline to be lacking in its mutual exclusivity (meaning nothing can be in two camps at the same time and at the same level), or if it is not jointly exhaustive (meaning that there are situations not covered by a parent topic and therefore would otherwise be left out), please clone this repo, make the necessary changes (slowly and methodically), and commit them back. 
 
 The first assertion is that everything in a society can be divided into two sets of two areas; Rights & Responsibilities, and Permissible & Prohibited.
-
 # Rights
-## Humans
-### Persons
-## Non-humans
-### Animals (Animal Rights goes here)
-### Living things (Namely renewable things like trees, plants, sponges, etc.)
-### Environment (Namely non-renewable things like air, water, chemicals, compounds, etc.) 
-
-## Essentials for Life
-### Food
-### Shelter
-### Clothing
-### Healthcare
-#### Medically necessary for issues beyond ones control
-#### Not medically optional (we'd have to draw a boundary around each and leave some stuff in the gray areas)
-### Safety
-#### Infrastructure (roads, power, clean water, etc.)
-#### Security
-##### Policing
-##### Surveillance
-###### Advantages
-###### Disadvantages
-
-## Peace
-### Domestic
-### Foreign
-
 # Responsibilities
-## Self
-## Other individuals
-### Humans (per fuzzy percentage of DNA)
-#### Persons (a philosophical moral definition goes here)
-### Non-Humans (per fuzzy percentage of DNA)
-Animal rights goes here.
-#### Persons who deserve consideration
-Birth to Death (Abortion -> Euthanasia)
-#### Persons who do not deserve consideration
-(Capital Punishment goes here)
-#### The whole of society (from some persons to all persons)
-## Love
-### Care for those who cannot care for themselves
-## Respect
-Involvement in the wellbeing of everyone
-## Peace
-
-# Permissible
-Various freedoms one may enjoy without interference from government or others
 
 # Prohibited 
 ## Theft
